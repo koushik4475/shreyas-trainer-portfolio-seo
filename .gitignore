@@ -1,5 +1,2 @@
-# Keep unstripped source originals and private planning notes out of git
-/*.jpg
-Trainer-Portfolio-SEO-Plan.md
 .DS_Store
 Thumbs.db
