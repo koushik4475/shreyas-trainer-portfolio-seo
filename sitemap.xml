@@ -2,30 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://shreyas-coach.example.com/</loc>
+    <loc>__SITE_URL__/</loc>
     <image:image>
-      <image:loc>https://shreyas-coach.example.com/images/shreyas-hero-960.jpg</image:loc>
+      <image:loc>__SITE_URL__/images/shreyas-hero-960.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://shreyas-coach.example.com/coaching/</loc>
+    <loc>__SITE_URL__/coaching/</loc>
   </url>
   <url>
-    <loc>https://shreyas-coach.example.com/work/</loc>
+    <loc>__SITE_URL__/work/</loc>
     <image:image>
-      <image:loc>https://shreyas-coach.example.com/images/shreyas-nidhi-subbaiah-1-960.jpg</image:loc>
+      <image:loc>__SITE_URL__/images/shreyas-nidhi-subbaiah-1-960.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://shreyas-coach.example.com/about/</loc>
+    <loc>__SITE_URL__/about/</loc>
     <image:image>
-      <image:loc>https://shreyas-coach.example.com/images/shreyas-portrait-960.jpg</image:loc>
+      <image:loc>__SITE_URL__/images/shreyas-portrait-960.jpg</image:loc>
     </image:image>
   </url>
   <url>
-    <loc>https://shreyas-coach.example.com/cv/</loc>
+    <loc>__SITE_URL__/cv/</loc>
   </url>
   <url>
-    <loc>https://shreyas-coach.example.com/contact/</loc>
+    <loc>__SITE_URL__/contact/</loc>
   </url>
 </urlset>

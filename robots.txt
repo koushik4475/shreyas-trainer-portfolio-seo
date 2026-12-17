@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shreyas-coach.example.com/sitemap.xml
+Sitemap: __SITE_URL__/sitemap.xml
