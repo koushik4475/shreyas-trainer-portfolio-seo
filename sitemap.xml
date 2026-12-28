@@ -15,6 +15,9 @@
     <image:image>
       <image:loc>__SITE_URL__/images/shreyas-nidhi-subbaiah-1-960.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>__SITE_URL__/images/shreyas-daali-dhananjaya-1-960.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>__SITE_URL__/about/</loc>
