@@ -29,3 +29,8 @@
   for = "/mark.svg"
   [headers.values]
     Cache-Control = "public, max-age=86400, must-revalidate"
+
+[[headers]]
+  for = "/cv/*.pdf"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, must-revalidate"

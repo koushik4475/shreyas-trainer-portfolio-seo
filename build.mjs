@@ -8,6 +8,6 @@ for (const path of ["index.html","about/index.html","coaching/index.html","work/
   const source = readFileSync(path,'utf8')
   writeFileSync('dist/'+path, source.replaceAll('__SITE_URL__',site))
 }
-for(const path of ['images','styles.css','motion.js','mark.svg']){
+for(const path of ['images','styles.css','motion.js','mark.svg','cv/Shreyas-Subramanya-Swamy-KB-Resume.pdf']){
   cpSync(path,'dist/'+path,{recursive:true})
 }
