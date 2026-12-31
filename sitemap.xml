@@ -34,9 +34,6 @@
   <url>
     <loc>__SITE_URL__/about/</loc>
     <image:image>
-      <image:loc>__SITE_URL__/images/shreyas-portrait-960.jpg</image:loc>
-    </image:image>
-    <image:image>
       <image:loc>__SITE_URL__/images/shreyas-certificate-skill-india-nsqf4-960.jpg</image:loc>
     </image:image>
     <image:image>
