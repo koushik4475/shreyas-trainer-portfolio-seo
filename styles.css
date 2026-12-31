@@ -63,6 +63,7 @@ article.card{margin-top:32px}
 article.card h2{margin-top:32px}
 figure.card{padding:0;overflow:hidden;transition:transform .35s;transform:perspective(900px) rotateX(var(--y,0deg)) rotateY(var(--x,0deg))}
 figure.card img,.hero img{aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+figure.card.cert img{aspect-ratio:auto;object-fit:contain}
 figcaption{padding:15px;font-size:14px}
 footer{border-top:1px solid var(--edge);padding:36px 0}
 footer .container{flex-wrap:wrap}
