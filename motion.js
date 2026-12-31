@@ -24,9 +24,9 @@ if(scene){
       index = (index + (i ? 1 : -1) + slides.length) % slides.length
       const next = slides[index].cloneNode(true)
       next.querySelector('img').loading = 'eager'
-      next.querySelector('source').sizes = '(min-width:820px) 55vw, 100vw'
+      next.querySelector('source').sizes = '(min-width: 801px) 58vw, 100vw'
       scene.querySelector('picture').replaceWith(next)
-      scene.querySelector('span').textContent = '0'+(index+1)+' / 0'+slides.length
+      scene.querySelector('span').textContent = String(index+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0')
       if(!reduce.matches) next.animate([{opacity:.4,transform:'translateZ(-65px)'},{opacity:1}],{duration:450})
     }
   })

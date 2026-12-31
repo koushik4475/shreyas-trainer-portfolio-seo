@@ -62,16 +62,17 @@ html:not(.enhanced) .scene figcaption{display:none}
 article.card{margin-top:32px}
 article.card h2{margin-top:32px}
 figure.card{padding:0;overflow:hidden;transition:transform .35s;transform:perspective(900px) rotateX(var(--y,0deg)) rotateY(var(--x,0deg))}
-figure.card img,.hero img{aspect-ratio:4/5;object-fit:cover;border-radius:14px}
-figure.card.cert img{aspect-ratio:auto;object-fit:contain}
+figure.card img,.hero img{aspect-ratio:4/5;object-fit:cover;object-position:center 18%;border-radius:14px}
+figure.card.cert img{aspect-ratio:auto;object-fit:contain;object-position:center}
 figcaption{padding:15px;font-size:14px}
-footer{border-top:1px solid var(--edge);padding:36px 0}
+footer{border-top:1px solid var(--edge);padding:36px 0 76px}
 footer .container{flex-wrap:wrap}
 @media(max-width:800px){
 .nav-wrap{flex-wrap:wrap;min-height:68px;gap:0}
 .enhanced .toggle{display:block;padding:12px 0}
 .enhanced .toggle[aria-expanded=false]+nav{display:none}
-nav{width:100%}nav ul{flex-wrap:wrap;gap:18px}
+nav{width:100%}nav ul{flex-wrap:wrap;gap:8px 18px}
+nav a{display:inline-flex;align-items:center;min-height:44px}
 .stage{display:block;min-height:auto}
 .intro{width:100%;padding:42px 0 0}
 .intro h1{font-size:24vw}
